@@ -1,0 +1,6 @@
+# 相亲对象综合价值评估系统 - 依赖包
+# Python 版本要求: >= 3.8
+
+# Streamlit - Web 应用框架
+streamlit>=1.28.0
+
